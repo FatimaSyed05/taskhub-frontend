@@ -1,3 +1,4 @@
+// Fixed: VITE_API_URL now properly configured via Azure env vars
 import { useState, useEffect } from 'react';
 import axios from 'axios';
 import './App.css';
