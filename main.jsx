@@ -1,3 +1,4 @@
+   // CI/CD pipeline test - Dec 12, 2026
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
